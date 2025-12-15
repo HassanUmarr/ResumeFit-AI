@@ -1,0 +1,9 @@
+{
+    "key": "data_ml",
+    "label": "Data Science / Machine Learning",
+    "must_have": ["python", "pandas", "numpy", "sql", "model", "evaluation"],
+    "nice_to_have": ["pytorch", "tensorflow", "xgboost", "feature engineering", "mlflow", "docker"],
+    "signals": ["cross-validation", "precision", "recall", "f1", "metrics", "dataset"],
+    "sections": ["Education", "Projects", "Skills"]
+  }
+  

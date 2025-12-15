@@ -1,0 +1,9 @@
+{
+    "key": "software_engineering",
+    "label": "Software Engineering",
+    "must_have": ["c", "java", "python", "data structures", "algorithms", "git", "debugging"],
+    "nice_to_have": ["linux", "docker", "sql", "apis", "unit testing", "ci/cd", "react", "node"],
+    "signals": ["performance", "memory", "complexity", "testing", "scalability"],
+    "sections": ["Education", "Projects", "Skills"]
+  }
+  

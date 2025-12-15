@@ -1,0 +1,9 @@
+{
+    "key": "product_business",
+    "label": "Product / Business Analyst",
+    "must_have": ["communication", "analysis", "stakeholders", "requirements", "excel"],
+    "nice_to_have": ["sql", "tableau", "power bi", "a/b testing", "roadmap", "metrics"],
+    "signals": ["impact", "business", "insights", "dashboards", "experiments"],
+    "sections": ["Education", "Experience", "Skills"]
+  }
+  
